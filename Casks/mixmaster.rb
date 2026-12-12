@@ -1,6 +1,6 @@
 cask "mixmaster" do
-  version "0.7.9"
-  sha256 "0ccd1b7df1d07725a41f3f8f2fee007fae8b0bb3199eb5ce491cbed7efca694d"
+  version "0.7.10"
+  sha256 "ace5b5291ab9bab14b5734b459351ef05984e5f5f1131cc371885381820be02b"
 
   url "https://github.com/trefvik/Mixmaster/releases/download/v#{version}/Mixmaster-#{version}-macos-universal.dmg"
   name "Mixmaster"
