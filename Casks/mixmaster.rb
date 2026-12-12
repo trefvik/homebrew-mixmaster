@@ -14,13 +14,13 @@ cask "mixmaster" do
 
   # The app updates itself from its menu, so brew upgrade leaves it alone.
   auto_updates true
+  depends_on :macos
 
   app "Mixmaster.app"
 
   # The app is not signed by Apple. Without this, macOS refuses to open it the first time.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Mixmaster.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Mixmaster.app"]
   end
 
   zap trash: [
